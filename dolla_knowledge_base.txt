@@ -1,0 +1,161 @@
+{
+  "company": {
+    "name": "Dolla Financial Services Limited",
+    "about_us": {
+      "tagline": "It's Simple. We Lend!",
+      "description": "Dolla Financial Services Limited is a Jamaican financial institution incorporated in 2009 and operational since October 2014. The company was listed on the Jamaica Stock Exchange on June 15, 2022 after an IPO that was 9.5 times oversubscribed. Dolla's mission is to provide progressive financial opportunities to ambitious individuals and businesses."
+    },
+    "mission": "To economically empower customers regardless of social or ethnic background by offering sustainable, ethical, and profitable financial solutions while retaining motivated employees and maximizing value for shareholders and communities.",
+    "vision": "To be the market-leading financial solutions provider delivering unique, world-class financial services.",
+    "corporate_values": {
+      "financial_inclusion": "Serve underbanked individuals including low-income earners, small businesses, and women entrepreneurs.",
+      "empowerment": "Provide clients with financial literacy tools, business support, and access to capital.",
+      "integrity": "Operate with transparency and compliance with all regulations.",
+      "customer_focus": "Prioritize personalized service and customer needs.",
+      "innovation": "Continuously evolve financial solutions to meet changing client needs."
+    }
+  },
+
+  "directors": [
+    {
+      "name": "Walter H. Scott",
+      "title": "Director",
+      "profile_summary": "King's Counsel attorney with 30+ years of practice in Jamaica and Barbados, specializing in commercial, civil, criminal litigation, gaming, regulatory, labour, mining, and libel law. Holds multiple board positions including Supreme Ventures entities and Mayberry Investments. Former chairman of Sygnus Capital and multiple government commissions."
+    },
+    {
+      "name": "Alison Taffe",
+      "title": "Director",
+      "profile_summary": "Financial consultant with 25+ years of experience in credit, relationship management, and operations across banking, wealth, and insurance. Expertise in operations, CX, digital integration, KPIs, and risk management."
+    },
+    {
+      "name": "Ryan Reid",
+      "title": "Director",
+      "profile_summary": "Co-founder and Group CEO of First Rock Group with 13+ years in finance and real estate. Holds a BSc in Banking & Finance, MBA in General Management, and completed Wharton studies in distressed asset investing. Member of First Angels and YPO."
+    },
+    {
+      "name": "Kadeen Mairs",
+      "title": "Director & CEO",
+      "profile_summary": "CEO of Dolla Financial Services with 13+ years in the financial sector including credit unions, banks, investment banking, venture capital, and microfinance. Certified Expert in Microfinance from Frankfurt School. Holds a BSc in Business Administration and MBA in Marketing."
+    },
+    {
+      "name": "Dr. Michael Banbury",
+      "title": "Director",
+      "profile_summary": "Chief Medical Officer and co-founder of FirstRock Group. Background in private equity, distressed asset management, and corporate restructuring through studies at Wharton and Harvard. Honorary Consul of Indonesia in Jamaica."
+    },
+    {
+      "name": "Lisa Lewis",
+      "title": "Director",
+      "profile_summary": "30+ years in private sector leadership with major roles in Caribbean telecoms (Digicel, Cable & Wireless). Currently Operations Director of LHO Education, creators of LearningHub.online. Has served on several government boards and holds a BSc in Computer Science and Business Administration."
+    }
+  ],
+
+  "management_team": [
+    {
+      "name": "Kenroy Kerr",
+      "position": "Chief Executive Officer",
+      "profile_summary": "13+ years in banking and finance. Former Head of Credit & Risk at Dolla Financial. Specializes in loan innovation, risk management, and portfolio quality. Holds an MBA (Organizational Development) with distinction from Aston University and a BSc in Business Studies (Accounting)."
+    },
+    {
+      "name": "Trevene McKenzie",
+      "position": "Chief Financial Officer",
+      "profile_summary": "Chartered Accountant with 10+ years in accounting across finance, outsourcing, and telecoms. Former Head of Finance (Technical & Networks) at Digicel Group. Holds a BSc in Accounting & Economics; member of AICPA and ICAJ."
+    }
+  ],
+
+  "contact_information": {
+    "email": "info@Turbofinancial.com",
+    "phone_primary": "876-92TURBO (923-6552)",
+    "opening_hours": {
+      "monday_thursday": "8:30 am - 4:30 pm",
+      "friday": "8:30 am - 4:00 pm"
+    },
+    "branches": [
+      { "location": "Head Office, 88 Barbican Road, Kingston 6", "phone": "876-923-6552" },
+      { "location": "Fairview II Office Park, Montego Bay, St. James", "phone": "876-619-3703" },
+      { "location": "Sunshine Outlet Mall, Portmore, St. Catherine", "phone": "876-672-6194" },
+      { "location": "Midway Mall, Mandeville, Manchester", "phone": "876-727-9483" },
+      { "location": "Main Street, Discovery Bay, St. Ann", "phone": "876-670-0058" },
+      { "location": "Hendon Mall, Savanna-la-Mar, Westmoreland", "phone": "876-955-9186" },
+      { "location": "Royes Plaza, Junction, St. Elizabeth", "phone": "876-725-1416" },
+      { "location": "Mosely Drive, Lucea, Hanover", "phone": "876-956-2200" },
+      { "location": "105 Barnett Street, Montego Bay", "phone": "876-325-6304" },
+      { "location": "2-4 Duke Street, Falmouth", "phone": "876-617-2496" },
+      { "location": "56 Rosemary Lane, Morant Bay, St. Thomas", "phone": "876-516-8369" }
+    ]
+  },
+
+  "faq": {
+    "services_offered": "Personal Loans and Business Loans.",
+    "opening_hours": "Mon–Thu 8:30 AM – 4:30 PM, Fri 8:30 AM – 4:00 PM",
+    "personal_loan_requirements": [
+      "1 passport-sized photo",
+      "TRN",
+      "Valid ID",
+      "Proof of Address",
+      "Job Letter",
+      "Two recent pay slips (four if fortnightly)",
+      "Employment for at least 6 months"
+    ],
+    "business_loan_requirements": [
+      "1 passport-sized photo",
+      "TRN",
+      "Valid ID",
+      "Asset list",
+      "Home and business proof of address",
+      "Evidence of trading activity",
+      "Business operating for at least 1 year"
+    ],
+    "max_loan_amount": "Determined by proof of income.",
+    "weekend_hours": "Closed on weekends.",
+    "online_application": "https://Turbofinancial.com/jm/Dolla-loans/",
+    "appointment_required": "No appointment needed during working hours.",
+    "max_loan_tenure": "Up to 24 months, with possible extensions."
+  },
+
+  "loan_products": [
+    {
+      "name": "Dolla Schola",
+      "description": "Loans for tuition, school supplies, and education expenses.",
+      "eligible_persons": ["Parents of enrolled students", "Employed students"],
+      "paperwork": ["Valid ID", "TRN", "Proof of address", "Enrollment letter", "Proof of income"],
+      "security_type": "Secured or unsecured",
+      "loan_amount": "Up to $500,000",
+      "payment_period": "Up to 24 months"
+    },
+    {
+      "name": "4Pay",
+      "description": "Financing for furniture, appliances, and equipment purchased online or in-store.",
+      "eligible_persons": ["Individuals", "Business customers"],
+      "paperwork": ["ID", "TRN", "Proof of income", "Proof of address", "Item invoice"],
+      "security_type": ["Equipment", "Real estate", "Motor vehicle"],
+      "loan_amount": "Up to $500,000",
+      "payment_period": "4 monthly installments"
+    },
+    {
+      "name": "Medi Pay",
+      "description": "Financing medical and cosmetic procedures for customers of partner medical companies.",
+      "eligible_persons": ["Individuals", "Business customers"],
+      "paperwork": ["ID", "TRN", "Proof of income", "Proof of address"],
+      "security_type": "Secured or unsecured",
+      "loan_amount": "Contact sales team",
+      "payment_period": "Up to 24 months"
+    },
+    {
+      "name": "Value Personal Loan",
+      "description": "Personal expense loans with same-day disbursement once approved.",
+      "eligible_persons": "Employees at Dolla-approved companies for at least 1 year",
+      "paperwork": [
+        "Application form",
+        "Passport photo",
+        "TRN",
+        "Valid ID",
+        "Proof of address",
+        "Job letter",
+        "Two recent pay slips"
+      ],
+      "security_type": "Salary deduction preferred; collateral or guarantors may be required",
+      "loan_amount": "$30,000 – $2,000,000",
+      "payment_period": "3 – 36 months"
+    }
+  ]
+}
