@@ -2081,7 +2081,7 @@
     "64dbb6696a8fab0013dba194": {
       "name": "ROOT",
       "type": "TOPIC",
-      "zoom": 53.06040234697809,
+      "zoom": 27.610716862544933,
       "nodes": {
         "start00000000000000000000": {
           "type": "start",
@@ -5410,7 +5410,7 @@
                 "value": [
                   {
                     "text": [
-                      "Bearer patdUpX8asBNfO6CK.168a4b17f4a09bc713aebc9c4a8eb01767c9a23ca31a92b3f6d839b9a9d9b45b"
+                      "Bearer "
                     ]
                   }
                 ]
@@ -6162,8 +6162,8 @@
           ]
         }
       },
-      "offsetX": 858.5549088412344,
-      "offsetY": 179.7435007696804,
+      "offsetX": -2266.075943065761,
+      "offsetY": 311.5703745026061,
       "modified": 1701833501,
       "creatorID": 1686040,
       "variables": [],
@@ -9325,7 +9325,7 @@
       "assigneeID": null,
       "description": "",
       "createdAt": "2025-12-02T18:49:41.000Z",
-      "updatedAt": "2026-01-08T04:34:48.000Z",
+      "updatedAt": "2026-01-12T12:45:23.000Z",
       "updatedByID": 1686040
     }
   ],
